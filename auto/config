@@ -10,6 +10,7 @@ lb config noauto \
     --mirror-chroot-security http://security.debian.org/debian-security/ \
     --mirror-binary http://deb.debian.org/debian/ \
     --mirror-binary-security http://security.debian.org/debian-security/ \
+    --keyring-packages debian-archive-keyring \
     --archive-areas "main contrib non-free-firmware" \
     --debian-installer false \
     --apt-recommends true \
