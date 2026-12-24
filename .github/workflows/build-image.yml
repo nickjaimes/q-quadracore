@@ -16,7 +16,7 @@ jobs:
       - name: Install live-build
         run: |
           sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends live-build
+          sudo apt-get install --yes --no-install-recommends live-build debian-archive-keyring
       - name: Configure image
         run: sudo ./auto/config
       - name: Build ISO
