@@ -11,16 +11,19 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    container:
+      image: debian:bookworm
+      options: --privileged
     steps:
       - uses: actions/checkout@v4
       - name: Install live-build
         run: |
-          sudo apt-get update
-          sudo apt-get install --yes --no-install-recommends live-build debian-archive-keyring
+          apt-get update
+          apt-get install --yes --no-install-recommends live-build debian-archive-keyring
       - name: Configure image
-        run: sudo ./auto/config
+        run: ./auto/config
       - name: Build ISO
-        run: sudo lb build
+        run: lb build
       - name: Upload ISO
         uses: actions/upload-artifact@v4
         with:

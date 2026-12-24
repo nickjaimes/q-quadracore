@@ -5,7 +5,6 @@ lb config noauto \
     --distribution bookworm \
     --architectures amd64 \
     --binary-images iso-hybrid \
-    --live-packages "live-boot live-config live-config-systemd" \
     --linux-packages linux-image \
     --linux-flavours amd64 \
     --mirror-bootstrap http://deb.debian.org/debian/ \
